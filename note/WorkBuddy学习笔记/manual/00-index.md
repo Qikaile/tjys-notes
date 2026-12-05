@@ -3,7 +3,7 @@
 
 这里有 WorkBuddy 官方文档的入口，需要查权威资料的时候来这。
 
-实战教程在 [案例库](../recipes/00-index.md)，这里是查参数、
+实战教程在 [案例库](note/WorkBuddy学习笔记/recipes/00-index.md)，这里是查参数、
 看能力边界、找官方说明的地方。
 
 ## 官方文档
@@ -46,8 +46,8 @@
 - **本指南**：大白话 + 实战场景，帮你快速上手和理解，
   但不替代官方文档的完整性
 
-建议：先看本指南的 [快速上手](../start/00-index.md)
-和 [案例库](../recipes/00-index.md) 建立直觉，
+建议：先看本指南的 [快速上手](note/WorkBuddy学习笔记/start/00-index.md)
+和 [案例库](note/WorkBuddy学习笔记/recipes/00-index.md) 建立直觉，
 具体能力边界和参数查官方文档。
 
 ## 致谢
@@ -59,7 +59,7 @@
 
 ## 下一步
 
-- 看完手册不知道干啥？去 [案例库](../recipes/00-index.md)
+- 看完手册不知道干啥？去 [案例库](note/WorkBuddy学习笔记/recipes/00-index.md)
   找个场景照着做
-- 想快速了解 WorkBuddy？看 [快速上手](../start/00-index.md)
-- 想知道有哪些功能？看 [功能总览](../features/00-index.md)
+- 想快速了解 WorkBuddy？看 [快速上手](note/WorkBuddy学习笔记/start/00-index.md)
+- 想知道有哪些功能？看 [功能总览](note/WorkBuddy学习笔记/features/00-index.md)

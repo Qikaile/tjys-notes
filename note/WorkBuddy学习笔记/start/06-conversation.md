@@ -45,4 +45,4 @@ PDF、Word、TXT、Markdown、Excel、CSV、PPT、常见图片、ZIP 压缩包�
 
 ## 下一步
 
-对话完了，看 [查看结果](./07-results.md)。
+对话完了，看 [查看结果](note/WorkBuddy学习笔记/start/07-results.md)。

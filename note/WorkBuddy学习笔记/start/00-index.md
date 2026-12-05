@@ -7,14 +7,14 @@
 
 ## 目录
 
-1. [WorkBuddy 是什么](./01-what-is-workbuddy.md)
-2. [下载安装](./02-installation.md)
-3. [跑第一个任务](./03-first-task.md)
-4. [认识界面](./04-interface.md)
-5. [创建任务](./05-create-task.md)
-6. [对话和追问](./06-conversation.md)
-7. [查看结果](./07-results.md)
-8. [任务管理](./08-task-management.md)
+1. [WorkBuddy 是什么](note/WorkBuddy学习笔记/start/01-what-is-workbuddy.md)
+2. [下载安装](note/WorkBuddy学习笔记/start/02-installation.md)
+3. [跑第一个任务](note/WorkBuddy学习笔记/start/03-first-task.md)
+4. [认识界面](note/WorkBuddy学习笔记/start/04-interface.md)
+5. [创建任务](note/WorkBuddy学习笔记/start/05-create-task.md)
+6. [对话和追问](note/WorkBuddy学习笔记/start/06-conversation.md)
+7. [查看结果](note/WorkBuddy学习笔记/start/07-results.md)
+8. [任务管理](note/WorkBuddy学习笔记/start/08-task-management.md)
 
 ## 学完能做到什么
 
@@ -26,4 +26,4 @@
 
 ## 下一步
 
-先从 [WorkBuddy 是什么](./01-what-is-workbuddy.md) 开始。
+先从 [WorkBuddy 是什么](note/WorkBuddy学习笔记/start/01-what-is-workbuddy.md) 开始。
