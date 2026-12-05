@@ -2,3 +2,4 @@
 - [如何使用docsify](/note/docsify.md)
 - [使用文档](/note/使用文档.md)
 - [利用Python进行数据分析](/note/利用Python进行数据分析第2版/README.md)
+- [WorkBuddy学习笔记](/note/WorkBuddy学习笔记/index.md)

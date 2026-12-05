@@ -41,7 +41,7 @@ docsify serve docs
      repo: 'https://github.com/qikaile/tjys-notes'
   }
 </script>
-<script src="https://cdn.qikaile.tk/npm/docsify/lib/docsify.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/docsify@4.12.1/lib/docsify.min.js"></script>
 ```
 
 ### 2.设置封面
