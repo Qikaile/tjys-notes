@@ -1258,6 +1258,12 @@ code .token {
       subMaxLevel:3,
       // 导航栏 _navbar.md
       loadNavbar: true,
+      // 子目录探测 _navbar/_sidebar 时映射到根文件，避免 404（docsify 逐级查找机制）
+      alias: {
+        '/note/_navbar\\.md': '/_navbar.md',
+        '/note/_sidebar\\.md': '/_sidebar.md',
+        '/note/.+/_navbar\\.md': '/_navbar.md'
+      },
 
       // 复制样式 (可以不加,有默认样式)
       copyCode: {
