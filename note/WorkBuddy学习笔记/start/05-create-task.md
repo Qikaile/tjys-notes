@@ -62,4 +62,4 @@ WorkBuddy 最强的能力是理解自然语言。你不需要学什么特殊语�
 
 ## 下一步
 
-任务创建了，学 [对话和追问](./06-conversation.md)。
+任务创建了，学 [对话和追问](note/WorkBuddy学习笔记/start/06-conversation.md)。

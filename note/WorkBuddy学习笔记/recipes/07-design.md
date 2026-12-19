@@ -59,6 +59,6 @@
 
 ## 下一步
 
-- 设计要配文案？看 [08 写邮件](./08-email.md)
-- 设计要放进 PPT？看 [03 做 PPT](./03-make-ppt.md)
-- 设计稿要做演示页？看 [06 写代码](./06-write-code.md)
+- 设计要配文案？看 [08 写邮件](note/WorkBuddy学习笔记/recipes/08-email.md)
+- 设计要放进 PPT？看 [03 做 PPT](note/WorkBuddy学习笔记/recipes/03-make-ppt.md)
+- 设计稿要做演示页？看 [06 写代码](note/WorkBuddy学习笔记/recipes/06-write-code.md)

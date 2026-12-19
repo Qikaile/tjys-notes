@@ -58,6 +58,6 @@
 
 ## 下一步
 
-- 要先做调研再汇报？看 [04 深度研究](./04-deep-research.md)
-- 要配套发邮件通知？看 [08 写邮件](./08-email.md)
-- 要做数据图表放进去？看 [02 数据分析](./02-data-analysis.md)
+- 要先做调研再汇报？看 [04 深度研究](note/WorkBuddy学习笔记/recipes/04-deep-research.md)
+- 要配套发邮件通知？看 [08 写邮件](note/WorkBuddy学习笔记/recipes/08-email.md)
+- 要做数据图表放进去？看 [02 数据分析](note/WorkBuddy学习笔记/recipes/02-data-analysis.md)

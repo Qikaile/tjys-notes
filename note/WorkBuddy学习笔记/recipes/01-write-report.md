@@ -61,6 +61,6 @@
 
 ## 下一步
 
-- 要做汇报 PPT？看 [03 做 PPT](./03-make-ppt.md)
-- 要发邮件版周报？看 [08 写邮件](./08-email.md)
-- 要深入分析某项工作的数据？看 [02 数据分析](./02-data-analysis.md)
+- 要做汇报 PPT？看 [03 做 PPT](note/WorkBuddy学习笔记/recipes/03-make-ppt.md)
+- 要发邮件版周报？看 [08 写邮件](note/WorkBuddy学习笔记/recipes/08-email.md)
+- 要深入分析某项工作的数据？看 [02 数据分析](note/WorkBuddy学习笔记/recipes/02-data-analysis.md)

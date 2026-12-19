@@ -46,4 +46,4 @@ WorkBuddy 不一样，它能**真的动手**：
 
 ## 下一步
 
-知道了是啥，接下来 [装软件](./02-installation.md)。
+知道了是啥，接下来 [装软件](note/WorkBuddy学习笔记/start/02-installation.md)。

@@ -57,6 +57,6 @@
 
 ## 下一步
 
-- 研究完要做汇报？看 [03 做 PPT](./03-make-ppt.md)
-- 研究报告要润色成文？看 [01 写报告](./01-write-report.md)
-- 涉及数据要分析？看 [02 数据分析](./02-data-analysis.md)
+- 研究完要做汇报？看 [03 做 PPT](note/WorkBuddy学习笔记/recipes/03-make-ppt.md)
+- 研究报告要润色成文？看 [01 写报告](note/WorkBuddy学习笔记/recipes/01-write-report.md)
+- 涉及数据要分析？看 [02 数据分析](note/WorkBuddy学习笔记/recipes/02-data-analysis.md)

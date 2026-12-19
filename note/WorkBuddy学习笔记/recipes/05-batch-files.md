@@ -56,6 +56,6 @@ results.xlsx」。看着没问题就说「开始」。
 
 ## 下一步
 
-- 处理完要分析数据？看 [02 数据分析](./02-data-analysis.md)
-- 要把结果做成报告？看 [01 写报告](./01-write-report.md)
-- 想学着自己改脚本？看 [06 写代码](./06-write-code.md)
+- 处理完要分析数据？看 [02 数据分析](note/WorkBuddy学习笔记/recipes/02-data-analysis.md)
+- 要把结果做成报告？看 [01 写报告](note/WorkBuddy学习笔记/recipes/01-write-report.md)
+- 想学着自己改脚本？看 [06 写代码](note/WorkBuddy学习笔记/recipes/06-write-code.md)

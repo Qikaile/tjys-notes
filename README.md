@@ -10,18 +10,18 @@
 
 
 ### 📱 Connect with me:
-[<img align="left" alt="Qikaile | Gmail" width="40px" height="40px" src="https://cdn.jsdelivr.net/npm/boke-cdn/icon/gmail.png" />][gmail]
-[<img align="left" alt="qikaile.tk" width="40px" height="40px" src="https://cdn.jsdelivr.net/npm/boke-cdn/icon/globe.png" />][website]
-[<img align="left" alt="Qikaile | YouTube" width="40px" height="40px" src="https://cdn.jsdelivr.net/npm/boke-cdn/icon/youtube.png" />][youtube]
-[<img align="left" alt="Qikaile | Facebook" width="40px" height="40px" src="https://cdn.jsdelivr.net/npm/boke-cdn/icon/facebook.png" />][facebook]
-[<img align="left" alt="Qikaile | Twitter" width="40px" height="40px" src="https://cdn.jsdelivr.net/npm/boke-cdn/icon/twitter.png" />][twitter]
-[<img align="left" alt="Qikaile | Instagram" width="40px" height="40px" src="https://cdn.jsdelivr.net/npm/boke-cdn/icon/instagram.png" />][instagram]
+[<img align="left" alt="Qikaile | Gmail" width="40px" height="40px" src="https://cdn.jsdmirror.com/npm/boke-cdn/icon/gmail.png" />][gmail]
+[<img align="left" alt="qikaile.tk" width="40px" height="40px" src="https://cdn.jsdmirror.com/npm/boke-cdn/icon/globe.png" />][website]
+[<img align="left" alt="Qikaile | YouTube" width="40px" height="40px" src="https://cdn.jsdmirror.com/npm/boke-cdn/icon/youtube.png" />][youtube]
+[<img align="left" alt="Qikaile | Facebook" width="40px" height="40px" src="https://cdn.jsdmirror.com/npm/boke-cdn/icon/facebook.png" />][facebook]
+[<img align="left" alt="Qikaile | Twitter" width="40px" height="40px" src="https://cdn.jsdmirror.com/npm/boke-cdn/icon/twitter.png" />][twitter]
+[<img align="left" alt="Qikaile | Instagram" width="40px" height="40px" src="https://cdn.jsdmirror.com/npm/boke-cdn/icon/instagram.png" />][instagram]
 
 <br />
 <br />
 
 
-<img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60" height="50.1" alt=""> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> 😊</em>
+<img src="./img/giphy/welcome.gif" width="60" height="50.1" alt=""> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> 😊</em>
 
 ---
 [website]: https://qikaile.tk

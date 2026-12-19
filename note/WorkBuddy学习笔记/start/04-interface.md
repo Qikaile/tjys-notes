@@ -51,4 +51,4 @@
 
 ## 下一步
 
-界面认识了，学 [创建任务](./05-create-task.md)。
+界面认识了，学 [创建任务](note/WorkBuddy学习笔记/start/05-create-task.md)。

@@ -34,4 +34,4 @@
 
 ## 下一步
 
-装好了，去 [跑第一个任务](./03-first-task.md)。
+装好了，去 [跑第一个任务](note/WorkBuddy学习笔记/start/03-first-task.md)。

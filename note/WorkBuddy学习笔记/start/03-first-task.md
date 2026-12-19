@@ -59,4 +59,4 @@ WorkBuddy 会：
 
 ## 下一步
 
-能跑任务了，接下来 [认识界面](./04-interface.md)。
+能跑任务了，接下来 [认识界面](note/WorkBuddy学习笔记/start/04-interface.md)。

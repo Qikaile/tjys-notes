@@ -56,6 +56,6 @@
 
 ## 下一步
 
-- 分析完要做汇报？看 [03 做 PPT](./03-make-ppt.md)
-- 要写成分析报告？看 [01 写报告](./01-write-report.md)
-- 要批量处理多个数据文件？看 [05 批量文件处理](./05-batch-files.md)
+- 分析完要做汇报？看 [03 做 PPT](note/WorkBuddy学习笔记/recipes/03-make-ppt.md)
+- 要写成分析报告？看 [01 写报告](note/WorkBuddy学习笔记/recipes/01-write-report.md)
+- 要批量处理多个数据文件？看 [05 批量文件处理](note/WorkBuddy学习笔记/recipes/05-batch-files.md)

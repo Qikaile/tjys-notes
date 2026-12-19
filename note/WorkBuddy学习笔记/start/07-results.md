@@ -55,4 +55,4 @@ WorkBuddy 干活的时候，右边会实时显示结果。四个标签页：
 
 ## 下一步
 
-结果看完了，学 [任务管理](./08-task-management.md)。
+结果看完了，学 [任务管理](note/WorkBuddy学习笔记/start/08-task-management.md)。

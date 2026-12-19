@@ -61,6 +61,6 @@
 
 ## 下一步
 
-- 要做用户调研定方向？看 [04 深度研究](./04-deep-research.md)
-- 要批量处理脚本？看 [05 批量文件处理](./05-batch-files.md)
-- 做完要写文档？看 [01 写报告](./01-write-report.md)
+- 要做用户调研定方向？看 [04 深度研究](note/WorkBuddy学习笔记/recipes/04-deep-research.md)
+- 要批量处理脚本？看 [05 批量文件处理](note/WorkBuddy学习笔记/recipes/05-batch-files.md)
+- 做完要写文档？看 [01 写报告](note/WorkBuddy学习笔记/recipes/01-write-report.md)

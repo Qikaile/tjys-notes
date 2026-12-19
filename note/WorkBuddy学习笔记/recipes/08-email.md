@@ -54,10 +54,10 @@
 > 给9折，但一开始报95折」，它会帮你铺垫。
 >
 > 周报邮件和单独的周报报告套路类似，但邮件版要更精简。
-> 看 [01 写报告](./01-write-report.md) 学写完整版。
+> 看 [01 写报告](note/WorkBuddy学习笔记/recipes/01-write-report.md) 学写完整版。
 
 ## 下一步
 
-- 要写完整周报？看 [01 写报告](./01-write-report.md)
-- 要做汇报 PPT？看 [03 做 PPT](./03-make-ppt.md)
-- 要先做调研再发沟通邮件？看 [04 深度研究](./04-deep-research.md)
+- 要写完整周报？看 [01 写报告](note/WorkBuddy学习笔记/recipes/01-write-report.md)
+- 要做汇报 PPT？看 [03 做 PPT](note/WorkBuddy学习笔记/recipes/03-make-ppt.md)
+- 要先做调研再发沟通邮件？看 [04 深度研究](note/WorkBuddy学习笔记/recipes/04-deep-research.md)

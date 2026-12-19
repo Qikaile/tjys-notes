@@ -57,4 +57,4 @@
 
 ## 下一步
 
-基础用法学完了。想深入看 [功能详解](../features/00-index.md)，或直接看 [实战案例](../recipes/00-index.md)。
+基础用法学完了。想深入看 [功能详解](note/WorkBuddy学习笔记/features/00-index.md)，或直接看 [实战案例](note/WorkBuddy学习笔记/recipes/00-index.md)。
