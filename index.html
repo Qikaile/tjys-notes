@@ -1666,13 +1666,14 @@ code .token {
   }
 }
 </style>
-<!-- sw.js -->
+<!-- sw.js：首屏完成后注册，启用 Workbox 缓存；失败不影响页面 -->
     <script>
         if ("serviceWorker" in navigator) {
             window.addEventListener("load", function () {
-                navigator.serviceWorker.getRegistrations().then(function (registrations) {
-                    registrations.forEach(function (registration) { registration.unregister(); });
-                });
+                navigator.serviceWorker.register('/sw.js')
+                    .catch(function (error) {
+                        console.warn('ServiceWorker 注册失败:', error);
+                    });
             });
         }
     </script>
