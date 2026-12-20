@@ -1067,28 +1067,26 @@ code .token {
             return h === 'README' || h === '' || h === '/' || p === 'README' || p === '';
           }
 
-            // 正文渲染后追加容器；仅 404 不显示评论
+            // 正文渲染后追加容器；仅介绍页保留评论，404 与文章页不显示评论
           hook.afterEach(function (html, next) {
             var path = (vm.route && vm.route.path) || '';
             if (/^\/404/.test(path)) { next(html); return; }
-            // 介绍页不显示装饰条，其余文章保留；评论区与评论标题不受影响
-            var endBar = isIntroPage() ? '' : READ_OVER;
+            var intro = isIntroPage();
+            // 介绍页不显示装饰条，其余文章保留
+            var endBar = intro ? '' : READ_OVER;
+            if (!intro) { next(html + endBar); return; }
             // 预留高度，避免 Waline 延迟挂载表单时撑开页面导致布局偏移(CLS)
-            next(html + endBar + COMMENT_TITLE + '<div class="waline-wrap"><div id="waline" style="min-height:320px"></div><button type="button" class="wl-toggle" aria-expanded="false" style="display:none">查看留言 (0)</button></div>');
+            next(html + COMMENT_TITLE + '<div class="waline-wrap"><div id="waline" style="min-height:320px"></div><button type="button" class="wl-toggle" aria-expanded="false" style="display:none">查看留言 (0)</button></div>');
           });
 
           // 封面页点击「开始阅读」后 docsify 只滚动并给 body 加 sticky，不重渲染。
-          // 监听该状态变化，动态在正文末尾注入评论区容器。
+          // 仅介绍页需要动态补上评论区容器，文章页由 afterEach 处理且不显示评论。
           var bodyObserver = new MutationObserver(function () {
             if (!document.body.classList.contains('sticky')) { return; }
+            if (!isIntroPage()) { return; }
             if (document.querySelector('.waline-wrap')) { return; }
             var main = document.querySelector('.markdown-section') || document.getElementById('main');
             if (!main) { return; }
-            if (!document.querySelector('.read-over') && !isIntroPage()) {
-              var ro = document.createElement('div');
-              ro.innerHTML = READ_OVER;
-              main.appendChild(ro.firstChild);
-            }
             if (!document.querySelector('.comment-title')) {
               var ct = document.createElement('div');
               ct.innerHTML = COMMENT_TITLE;
@@ -1125,8 +1123,8 @@ code .token {
           function mount() {
             var el = document.getElementById('waline');
             if (!el || !window.Waline) { return; }
-            // 用文档哈希作为评论路径，保证每篇文档独立，且避开首页 '/' 的历史数据
-            var hash = (location.hash || '').replace(/^#\/?/, '');
+            // 评论仅用于介绍页，去掉查询参数后统一映射到 README.md，避免「开始阅读」后的 ?id=main 影响计数
+            var hash = (location.hash || '').replace(/^#\/?/, '').split('?')[0];
             var docPath = '/' + (hash || 'README.md');
             // docsify 切换路由会重建容器 DOM，需销毁旧实例后重新挂载
             if (instance && typeof instance.destroy === 'function') {
