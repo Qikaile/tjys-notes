@@ -1666,14 +1666,18 @@ code .token {
   }
 }
 </style>
-<!-- sw.js：首屏完成后注册，启用 Workbox 缓存；失败不影响页面 -->
+<!-- 注销 Service Worker 并清理缓存，避免评论计数读到缓存旧值 -->
     <script>
         if ("serviceWorker" in navigator) {
             window.addEventListener("load", function () {
-                navigator.serviceWorker.register('/sw.js')
-                    .catch(function (error) {
-                        console.warn('ServiceWorker 注册失败:', error);
+                navigator.serviceWorker.getRegistrations().then(function (registrations) {
+                    registrations.forEach(function (registration) { registration.unregister(); });
+                });
+                if (window.caches) {
+                    caches.keys().then(function (keys) {
+                        keys.forEach(function (key) { caches.delete(key); });
                     });
+                }
             });
         }
     </script>
