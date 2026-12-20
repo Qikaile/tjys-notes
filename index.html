@@ -1278,6 +1278,20 @@ code .token {
               window.addEventListener('load', function () { setTimeout(afterReady, 0); }, { once: true });
             }
           });
+        },
+        // 顶部导航仅在封面首页显示，进入正文或文章页后隐藏
+        function navbarPlugin(hook, vm) {
+          function sync() {
+            var cover = document.querySelector('section.cover.show');
+            var sticky = document.body.classList.contains('sticky');
+            document.body.classList.toggle('show-navbar', !!cover && !sticky);
+          }
+          hook.doneEach(function () {
+            sync();
+            requestAnimationFrame(sync);
+          });
+          var observer = new MutationObserver(sync);
+          observer.observe(document.body, { attributes: true, attributeFilter: ['class'] });
         }
       ],
             search: {
@@ -1805,6 +1819,21 @@ a[href*="myssl.com"] {
     padding: 10px !important;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1) !important;
   }
+  /* 手机端隐藏回到顶部按钮，仅桌面端显示 */
+  .scroll-to-top {
+    display: none !important;
+  }
+  /* 手机端打开侧栏时移除首页封面，避免隐藏后仍占满一屏造成空白；关闭侧栏后恢复 */
+  body.close section.cover.show {
+    display: none !important;
+  }
+}
+/* 顶部导航仅封面首页显示；正文页、文章页及手机端侧栏打开时隐藏 */
+nav.app-nav {
+  display: none !important;
+}
+body.show-navbar:not(.close) nav.app-nav {
+  display: block !important;
 }
 </style>
 <!-- 注销 Service Worker 并清理缓存，避免评论计数读到缓存旧值 -->
