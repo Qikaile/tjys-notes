@@ -1701,6 +1701,112 @@ code .token {
   }
 }
 </style>
+<!-- 自定义 CSS 增强：引用框、图标混排、评论区、悬浮按钮、侧栏开关 -->
+<style>
+/* =========================================
+1. 优化个人简介区（引用框）留白与视觉层次
+========================================= */
+.markdown-section blockquote {
+  padding: 10px 16px;
+  margin: 1em 0;
+  border-left: 4px solid #42b983; /* 可按你的主题色修改 */
+  background-color: #f8f9fa;
+  border-radius: 0 6px 6px 0;
+}
+.markdown-section blockquote p {
+  margin: 0;
+  font-size: 0.95em;
+  color: #555;
+}
+/* =========================================
+2. 社交图标与文字混排对齐优化
+========================================= */
+/* 让包含社交图标或小人配图的段落垂直居中、整齐排列 */
+.markdown-section p img {
+  vertical-align: middle;
+  margin: 0 4px 4px 0;
+}
+/* 如果社交图标在独立容器或连续的 <a><img></a> 中，优化间距 */
+.markdown-section a img {
+  transition: transform 0.2s ease;
+}
+.markdown-section a img:hover {
+  transform: translateY(-2px);
+}
+/* 针对底部欢迎语与配图混排的窄屏换行优化 */
+@media (max-width: 768px) {
+  .markdown-section p {
+    line-height: 1.7;
+    word-break: break-word;
+  }
+}
+/* =========================================
+3. 移动端评论区表单自适应（适配 Valine / Waline / Gitalk）
+========================================= */
+@media (max-width: 768px) {
+  /* Valine / Waline 评论框顶部昵称、邮箱、网址三栏改单列 */
+  .v[data-class="v"] .vwrap .vheader,
+  .wl-editor-container .wl-header,
+  .vheader {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+  .v[data-class="v"] .vwrap .vheader .vinput,
+  .wl-header .wl-header-item,
+  .vheader input {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    border-bottom: 1px dashed #dedede !important;
+    padding: 8px 4px !important;
+  }
+  /* 增加评论区底部留白，防止被悬浮按钮遮挡 */
+  .v[data-class="v"],
+  #vcomments,
+  #waline {
+    padding-bottom: 60px !important;
+  }
+}
+/* =========================================
+4. 隐藏或调整右下角悬浮图标（避免遮挡内容）
+========================================= */
+/* 隐藏 MySSL 安全认证浮标（如确实需要展示，建议移至页脚固定位置） */
+#myssl_seal,
+#cc-myssl-id,
+img[src*="myssl.com"],
+a[href*="myssl.com"] {
+  display: none !important;
+}
+/* 优化 docsify-scroll-to-top「回到顶部」按钮，缩小尺寸并降低遮挡感 */
+.scroll-to-top {
+  right: 14px !important;
+  bottom: 20px !important;
+  width: 36px !important;
+  height: 36px !important;
+  line-height: 36px !important;
+  font-size: 16px !important;
+  border-radius: 50% !important;
+  opacity: 0.75 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+  transition: opacity 0.2s ease !important;
+}
+.scroll-to-top:hover {
+  opacity: 1 !important;
+}
+/* 窄屏下微调左下角侧边栏折叠按钮位置，避免与底部文字冲突 */
+@media (max-width: 768px) {
+  .sidebar-toggle,
+  body.close .sidebar-toggle {
+    bottom: 20px !important;
+    left: 14px !important;
+    width: 36px !important;
+    background-color: rgba(255, 255, 255, 0.85) !important;
+    border-radius: 50% !important;
+    padding: 10px !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1) !important;
+  }
+}
+</style>
 <!-- 注销 Service Worker 并清理缓存，避免评论计数读到缓存旧值 -->
     <script>
         if ("serviceWorker" in navigator) {
